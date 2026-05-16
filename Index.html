@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Swathi & Raj</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Great+Vibes&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --deep-red: #B22222;
+            --soft-pink: #FFC0CB;
+            --warm-orange: #FF8C00;
+            --white: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--white);
+            color: #333;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Floral Background Accents */
+        .floral-corner {
+            position: fixed;
+            width: 300px;
+            z-index: -1;
+            opacity: 0.8;
+        }
+        .top-left { top: -50px; left: -50px; transform: rotate(10deg); }
+        .bottom-right { bottom: -50px; right: -50px; transform: rotate(190deg); }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            border: 2px solid var(--gold);
+            margin-top: 50px;
+            margin-bottom: 50px;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            color: var(--deep-red);
+            margin-bottom: 10px;
+        }
+
+        .couple-names {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin: 20px 0;
+        }
+
+        .illustration {
+            width: 250px;
+            height: auto;
+            margin: 30px 0;
+            border-radius: 50%;
+            border: 5px solid var(--soft-pink);
+        }
+
+        .event-card {
+            background: linear-gradient(135deg, #fff5f5 0%, #fffbf0 100%);
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 15px;
+            border-left: 10px solid var(--warm-orange);
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--deep-red);
+            font-size: 2.2rem;
+        }
+
+        .details {
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+
+        .map-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background-color: var(--gold);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .map-btn:hover {
+            background-color: var(--deep-red);
+            transform: scale(1.05);
+        }
+
+        .footer-message {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            margin-top: 50px;
+            color: var(--deep-red);
+            padding: 0 20px;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://www.transparentpng.com/download/floral/red-pink-flower-design-png-4.png" class="floral-corner top-left" alt="floral">
+    <img src="https://www.transparentpng.com/download/floral/red-pink-flower-design-png-4.png" class="floral-corner bottom-right" alt="floral">
+
+    <div class="container">
+        <p style="letter-spacing: 5px; color: var(--warm-orange);">SAVE THE DATE</p>
+        
+        <h1>Wedding Invitation</h1>
+        
+        <img src="1778924810589.jpg" alt="Couple Illustration" class="illustration">
+
+        <div class="couple-names">
+            Dr. Swathi Swaminathan <br>
+            <span style="font-size: 1.5rem; color: #777;">&</span> <br>
+            Raj
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="event-card">
+            <h2>The Wedding Ceremony</h2>
+            <div class="details">
+                <strong>Monday, 4th May 2026</strong><br>
+                Muhurtham: 10:00 AM — 10:40 AM<br><br>
+                <strong>Venue:</strong><br>
+                Al Saj Convention Centre, Parippally<br>
+                <a href="https://www.google.com/maps/search/al+saj+convention+centre+parippally" target="_blank" class="map-btn">📍 View on Google Maps</a>
+            </div>
+        </div>
+
+        <div class="event-card" style="border-left-color: var(--gold);">
+            <h2>The Grand Reception</h2>
+            <div class="details">
+                <strong>Tuesday, 5th May 2026</strong><br>
+                4:00 PM to 9:30 PM<br><br>
+                <strong>Venue:</strong><br>
+                Bharat Mata Convention Center, Kollam<br>
+                <a href="https://www.google.com/maps/search/Bharat+Mata+convention+center+kollam" target="_blank" class="map-btn">📍 View on Google Maps</a>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer-message">
+            "As we begin this new chapter of our lives, <br> 
+            we cordially invite you to join us in our celebration <br> 
+            and seek your heartfelt blessings."
+        </div>
+        
+        <p style="margin-top: 30px; font-weight: bold; color: var(--gold);">With Love, The Swaminathan & Raj Families</p>
+    </div>
+
+</body>
+</html>
